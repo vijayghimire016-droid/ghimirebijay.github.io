@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Full stack portfolio | Bijay Ghimire</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&display=swap" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg sticky-top bg-body border-bottom">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#top">Bijay Ghimire</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto"><li><a class="nav-link" href="#fullstack">Full stack</a></li><li><a class="nav-link" href="#html">HTML</a></li><li><a class="nav-link" href="#css">CSS</a></li><li><a class="nav-link" href="#bootstrap">Bootstrap</a></li><li><a class="nav-link" href="#js">JavaScript</a></li><li><a class="nav-link" href="#project">Mini project</a></li></ul>
+    </div>
+  </div>
+</nav>
+<header id="top" class="hero">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-6">
+        <div class="intro-id d-flex align-items-center gap-3 mb-3">
+          <img class="avatar" src="img/bijay.jpg" width="150" height="150" alt="Photo of Bijay Ghimire smiling, wearing a striped shirt and glasses">
+          <div>
+            <p class="welcome text-uppercase fw-semibold mb-1">Welcome to my profile</p>
+            <h1 class="mb-0">Bijay Ghimire</h1>
+          </div>
+        </div>
+        <p class="lead mb-1">I am <span id="typed" class="typed"></span><span class="caret" aria-hidden="true">|</span></p>
+        <p class="mb-4">Student ID bj28ob &middot; CET138 Full Stack Development</p>
+        <a class="btn btn-light me-2" href="#fullstack">See my work</a>
+        <a class="btn btn-outline-light" href="#project">Try the study planner</a>
+      </div>
+      <div class="col-lg-6">
+        <div class="card text-body shadow">
+          <div class="card-header">
+            <ul class="nav nav-pills card-header-pills" id="introTabs" role="tablist">
+              <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tabAbout" type="button" role="tab" aria-controls="tabAbout" aria-selected="true">About me</button></li>
+              <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tabSkills" type="button" role="tab" aria-controls="tabSkills" aria-selected="false">My skills</button></li>
+              <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tabGoals" type="button" role="tab" aria-controls="tabGoals" aria-selected="false">My goals</button></li>
+            </ul>
+          </div>
+          <div class="card-body tab-content">
+            <div class="tab-pane fade show active" id="tabAbout" role="tabpanel">
+              <p>Hello, I am Bijay Ghimire, a student on the CET138 Full Stack Development module. I am preparing to apply for junior full stack developer roles.</p>
+              <p class="mb-0">This portfolio shows what I have learned about full stack development, HTML, CSS, Bootstrap and JavaScript. Every section has a working demo that you can use.</p>
+            </div>
+            <div class="tab-pane fade" id="tabSkills" role="tabpanel">
+              <p class="small text-body-secondary">Click a skill to see what I can do with it.</p>
+              <div id="skillChips" class="d-flex flex-wrap gap-2 mb-3">
+                <button class="btn btn-outline-primary btn-sm active" data-skill="stack">Full stack</button>
+                <button class="btn btn-outline-primary btn-sm" data-skill="html">HTML</button>
+                <button class="btn btn-outline-primary btn-sm" data-skill="css">CSS</button>
+                <button class="btn btn-outline-primary btn-sm" data-skill="bootstrap">Bootstrap</button>
+                <button class="btn btn-outline-primary btn-sm" data-skill="js">JavaScript</button>
+              </div>
+              <div id="skillInfo" class="skill-info" role="status"><strong id="skillTitle"></strong><p id="skillText" class="mb-2"></p><a id="skillLink" class="btn btn-sm btn-primary" href="#">See the demo</a></div>
+            </div>
+            <div class="tab-pane fade" id="tabGoals" role="tabpanel">
+              <p>My aim is to work as a junior full stack developer, building pages that are easy to use and work on any device.</p>
+              <p class="mb-0">My next step is to replace the simulated server in my demo with a real back end and database.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="container">
+<section id="fullstack">
+  <h2>1. What is full stack development?</h2>
+  <p>Full stack development means building both sides of a web application. The <strong>front end</strong> runs in the user’s browser (HTML, CSS, JavaScript). The <strong>back end</strong> runs on a server (for example Node.js, Python or PHP) and applies the rules of the application. A <strong>database</strong> (for example MySQL or MongoDB) keeps the data. The two ends communicate using HTTP requests and responses.</p>
+  <p>A <strong>static</strong> page sends the same files to every visitor. A <strong>dynamic</strong> application builds or updates content according to the user and the stored data.</p>
+  <figure class="arch" aria-labelledby="archCap">
+    <div class="arch-flow">
+      <div class="tier t1"><div class="tier-head"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="9" width="38" height="30" rx="4" fill="none" stroke="#fff" stroke-width="3"/><path d="M5 17h38" stroke="#fff" stroke-width="3"/><circle cx="11" cy="13" r="1.6" fill="#fff"/><circle cx="17" cy="13" r="1.6" fill="#fff"/><path d="M15 27l-4 4 4 4M33 27l4 4-4 4M27 25l-6 12" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>Front end</h3><span>Client / browser</span></div></div><p>What the visitor sees and uses. It builds the page, reacts to clicks and sends requests.</p><ul class="chips"><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li></ul></div>
+      <div class="link" aria-hidden="true"><span class="arrow-out"><b>1 &nbsp;HTTP request</b></span><span class="line"></span><span class="arrow-in"><b>4 &nbsp;Response</b></span></div>
+      <div class="tier t2"><div class="tier-head"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="7" width="34" height="14" rx="3" fill="none" stroke="#fff" stroke-width="3"/><rect x="7" y="27" width="34" height="14" rx="3" fill="none" stroke="#fff" stroke-width="3"/><circle cx="14" cy="14" r="2" fill="#fff"/><circle cx="14" cy="34" r="2" fill="#fff"/><path d="M24 14h12M24 34h12" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><div><h3>Back end</h3><span>Server / application</span></div></div><p>Receives the request, checks the input, applies the rules and builds the response.</p><ul class="chips"><li>Node.js</li><li>Python</li><li>PHP</li><li>REST API</li></ul></div>
+      <div class="link" aria-hidden="true"><span class="arrow-out"><b>2 &nbsp;Query</b></span><span class="line"></span><span class="arrow-in"><b>3 &nbsp;Data</b></span></div>
+      <div class="tier t3"><div class="tier-head"><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="12" rx="15" ry="6" fill="none" stroke="#fff" stroke-width="3"/><path d="M9 12v24c0 3.3 6.7 6 15 6s15-2.7 15-6V12M9 24c0 3.3 6.7 6 15 6s15-2.7 15-6" fill="none" stroke="#fff" stroke-width="3"/></svg><div><h3>Database</h3><span>Data storage</span></div></div><p>Keeps the data safe so it is still there after a refresh or restart.</p><ul class="chips"><li>MySQL</li><li>PostgreSQL</li><li>MongoDB</li></ul></div>
+    </div>
+    <figcaption id="archCap"><strong>Figure 1.</strong> Full stack architecture. A request travels from the browser to the server and database (steps 1 and 2), and the answer travels back (steps 3 and 4).</figcaption>
+  </figure>
+  <div class="demo">
+    <h3>Live demo: follow one request</h3>
+    <p>This is a simulation in the browser: no real server is used, and <code>localStorage</code> stands in for the database.</p>
+    <label for="note" class="form-label">Write a note to save</label>
+    <div class="input-group"><input id="note" class="form-control" maxlength="80"><button id="send" class="btn btn-primary">Save note</button></div>
+    <ol id="flow" class="flow"><li>Browser collects the input</li><li>Request: POST /notes</li><li>Server checks the note is not empty</li><li>Database stores it</li><li>Response updates the page</li></ol>
+    <p id="status" role="status"></p>
+    <ul id="notes"></ul>
+    <button id="clear" class="btn btn-link p-0">Delete all notes</button>
+  </div>
+  <p><strong>How it works:</strong> each step lights up in order. If the note is empty, the “server” rejects it at step 3. A valid note is stored and shown again after you refresh the page.</p>
+  <div class="ux"><h3>UI/UX design</h3><p><em>Visibility of system status</em>: the highlighted steps and message always tell the user what is happening, including what went wrong and how to fix it.</p></div>
+</section>
+<section id="html">
+  <h2>2. HTML</h2>
+  <p>HTML (HyperText Markup Language) describes the structure and meaning of a page using elements. Semantic elements such as <code>nav</code>, <code>header</code>, <code>main</code> and <code>section</code> help screen readers and search engines. This portfolio is built with them.</p>
+  <div class="demo">
+    <h3>Live demo: accessible form with built-in validation</h3>
+    <form id="signup">
+      <label class="form-label" for="name">Full name</label>
+      <input class="form-control mb-2" id="name" required minlength="3">
+      <label class="form-label" for="email">Email</label>
+      <input class="form-control mb-3" id="email" type="email" required>
+      <button class="btn btn-primary">Register</button>
+      <output class="d-block mt-2"></output>
+    </form>
+  </div>
+  <details><summary>Show the code for this demo</summary><pre data-source="#signup"></pre></details>
+  <p><strong>How it works:</strong> <code>required</code>, <code>minlength</code> and <code>type="email"</code> make the browser check the input before the form is submitted. Each <code>label</code> is linked to its input by <code>for</code> and <code>id</code>.</p>
+  <div class="ux"><h3>UI/UX design</h3><p><em>Error prevention</em> and accessibility: visible labels stay on screen while typing, unlike placeholder-only fields, and clicking a label focuses its input.</p></div>
+</section>
+<section id="css">
+  <h2>3. CSS</h2>
+  <p>CSS (Cascading Style Sheets) controls presentation: colour, spacing, type and layout. Rules are applied according to the cascade, specificity and inheritance. The box model treats each element as content, padding, border and margin.</p>
+  <div class="demo">
+    <h3>Live demo: Flexbox playground</h3>
+    <div class="row g-2 mb-3">
+      <div class="col-sm-6"><label for="justify" class="form-label">justify-content</label><select id="justify" class="form-select"><option>flex-start</option><option>center</option><option>space-between</option><option>space-evenly</option></select></div>
+      <div class="col-sm-6"><label for="gap" class="form-label">gap</label><input id="gap" type="range" class="form-range" min="0" max="40" value="8"></div>
+    </div>
+    <div id="box" class="box"><span>1</span><span>2</span><span>3</span></div>
+    <pre id="cssOut"></pre>
+  </div>
+  <p><strong>How it works:</strong> the controls change two Flexbox properties, and the code under the boxes shows the rule currently applied. Hover over a box to see a <code>transition</code> and <code>transform</code>:</p>
+  <pre>.box span { transition: transform .2s; }
+.box span:hover { transform: translateY(-8px); }</pre>
+  <div class="ux"><h3>UI/UX design</h3><p><em>Feedback and consistency</em>: movement on hover confirms which item the pointer is on. Colours are stored once as CSS variables, so the whole site stays consistent. Animation is switched off for users who prefer reduced motion.</p></div>
+</section>
+<section id="bootstrap">
+  <h2>4. Bootstrap framework</h2>
+  <p>Bootstrap is a front-end framework with ready-made CSS classes and JavaScript components. Its 12-column grid follows a mobile-first approach.</p>
+  <div class="demo" id="bs">
+    <h3>Live demo 1: the responsive grid</h3>
+    <p>Pick a screen size. The preview below behaves like a real device of that width, so you can see the cards move.</p>
+    <div class="btn-group mb-2" id="sizes" role="group" aria-label="Screen size">
+      <button class="btn btn-outline-primary active" data-w="360">Phone</button>
+      <button class="btn btn-outline-primary" data-w="640">Tablet</button>
+      <button class="btn btn-outline-primary" data-w="1000">Desktop</button>
+    </div>
+    <p id="sizeNote" class="fw-semibold" role="status"></p>
+    <div id="frameWrap"><div id="frameBox" class="frame-box"><iframe id="preview" title="Responsive grid preview"></iframe></div></div>
+    <p id="scaleNote" class="small text-body-secondary mt-2"></p>
+  </div>
+  <details><summary>Show the code for demo 1</summary><pre id="gridCode"></pre></details>
+  <template id="gridTpl"><div class="row g-2">
+  <div class="col-12 col-sm-6 col-lg-3"><div class="card"><div class="card-body">Card 1</div></div></div>
+  <div class="col-12 col-sm-6 col-lg-3"><div class="card"><div class="card-body">Card 2</div></div></div>
+  <div class="col-12 col-sm-6 col-lg-3"><div class="card"><div class="card-body">Card 3</div></div></div>
+  <div class="col-12 col-sm-6 col-lg-3"><div class="card"><div class="card-body">Card 4</div></div></div>
+</div></template>
+  <p><strong>How it works:</strong> every card has three classes. <code>col-12</code> means full width, so one card per row on a phone. <code>col-sm-6</code> means half width from 576px, so two per row on a tablet. <code>col-lg-3</code> means a quarter width from 992px, so four in a row on a desktop. Bootstrap picks the right one using the screen width.</p>
+  <div class="demo">
+    <h3>Live demo 2: a modal pop-up</h3>
+    <p>Click the button to open a pop-up window.</p>
+    <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#info">Open modal</button>
+  </div>
+  <div class="modal fade" id="info" tabindex="-1" aria-labelledby="infoTitle" aria-hidden="true"><div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h4 class="modal-title h5" id="infoTitle">Bootstrap modal</h4><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body">I wrote no JavaScript for this window. Bootstrap opens it because of the <code>data-bs-toggle="modal"</code> attribute on the button. Press Esc or click outside to close it.</div></div></div></div>
+  <div class="ux"><h3>UI/UX design</h3><p><em>Responsive design and recognition</em>: the layout adapts to the device, the menu collapses on phones, and familiar components mean users do not have to learn new controls.</p></div>
+</section>
+<section id="js">
+  <h2>5. JavaScript</h2>
+  <p>JavaScript adds behaviour. It can respond to events, change the DOM (the browser’s model of the page), check data and store it.</p>
+  <div class="demo">
+    <h3>Live demo: quiz</h3>
+    <p id="question" class="fw-bold"></p>
+    <div id="answers" class="d-grid gap-2"></div>
+    <p id="result" class="mt-3" role="status"></p>
+    <button id="next" class="btn btn-primary" hidden>Next question</button>
+  </div>
+  <details><summary>Show the code that checks an answer</summary><pre id="quizCode"></pre></details>
+  <p><strong>How it works:</strong> questions are stored in an array of objects. JavaScript creates a button for each option, listens for a click, compares the choice with the correct index and updates the score. The demo in section 1 and the study planner in section 6 also use JavaScript.</p>
+  <div class="ux"><h3>UI/UX design</h3><p><em>Immediate feedback and user control</em>: the answer is confirmed in words as well as colour, and the user decides when to move on.</p></div>
+</section>
+<section id="project">
+<h2>6. Mini project: study planner</h2>
+<p>This small application brings the topics together: a semantic form, Flexbox, Bootstrap components and JavaScript that creates, reads, updates and deletes data.</p>
+<div class="demo">
+  <form id="taskForm" class="row g-2">
+    <div class="col-sm-10"><label class="form-label" for="task">Task</label><input id="task" class="form-control" required maxlength="60"></div>
+        <div class="col-sm-2 d-flex align-items-end"><button class="btn btn-primary w-100">Add</button></div>
+  </form>
+  <div class="progress my-3"><div id="bar" class="progress-bar"></div></div>
+  <p id="count" role="status"></p>
+  <div class="btn-group mb-3" id="filters"><button class="btn btn-outline-primary active" data-filter="all">All</button><button class="btn btn-outline-primary" data-filter="open">To do</button><button class="btn btn-outline-primary" data-filter="done">Done</button></div>
+  <ul id="tasks" class="list-group mb-3"></ul>
+  <button id="export" class="btn btn-outline-secondary btn-sm">Download tasks as JSON</button>
+</div>
+<p><strong>How it works:</strong> tasks are objects in an array. Every change saves the array to <code>localStorage</code> and redraws the list. Filters use the array <code>filter()</code> method, and the download turns the array into a JSON file.</p>
+<div class="ux"><h3>UI/UX design</h3><p><em>Progress and control</em>: the bar shows how much is done, filters reduce clutter, and a deleted task can be restored with Undo.</p></div>
+<button id="undo" class="btn btn-warning" hidden>Undo delete</button>
+</section>
+</main>
+<footer class="text-center py-4 border-top">Bijay Ghimire · bj28ob · CET138 · <a href="#top">Back to top</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
